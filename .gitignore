@@ -1,1 +1,56 @@
-node_modules
+# =========================
+# Environment variables & secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# =========================
+# Dependencies
+# =========================
+node_modules/
+
+# =========================
+# Build output
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Logs
+# =========================
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# =========================
+# Local development
+# =========================
+.DS_Store
+Thumbs.db
+*.local
+
+# =========================
+# Editor settings
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Testing and coverage
+# =========================
+coverage/
+
+# =========================
+# Temporary files
+# =========================
+.tmp/
+temp/
