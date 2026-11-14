@@ -4,8 +4,8 @@
 
 [![Version 2.0.0](https://img.shields.io/badge/Version-2.0.0-blue.svg)](#-tentang-sitanpas-v2)
 [![DRPM 2025](https://img.shields.io/badge/Hibah-DRPM_Kemendiktisaintek_2025-green.svg)](#-konteks-akademik--program)
-[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.17822.91204-blue)](https://doi.org/10.13140/RG.2.2.17822.91204)
 [![License MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#-lisensi)
+[![Live App](https://img.shields.io/badge/Website-SITANPAS-orange.svg)](https://sitanpas.netlify.app/) 
 
 ---
 
