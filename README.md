@@ -65,27 +65,6 @@ Sebagai bentuk komitmen pada *open-science*, data empiris dan *benchmark* peneli
 
 ---
 
-## 📚 Publikasi Akademik & Sitasi
-
-Jika Anda menggunakan *source code*, arsitektur sistem, atau dataset dari proyek ini untuk keperluan riset akademis, mohon sitasi *Working Paper* teknis kami:
-
-**Text Citation (IEEE):**
-> L. Hakim and Y. A. Rahman, "SITANPAS v2: Evolution of a Digital Fish-Catch Information and Marketing Platform for South Ambesia, Central Sulawesi, Indonesia," Technical Working Paper, Faculty of Engineering, Tadulako University, Palu, Indonesia, 2026. DOI: 10.13140/RG.2.2.17822.91204
-
-**BibTeX:**
-```bibtex
-@techreport{hakim2026sitanpasv2,
-  author      = {Hakim, Lukman and Rahman, Yuli Asmi},
-  title       = {{SITANPAS v2: Evolution of a Digital Fish-Catch Information and Marketing Platform for South Ambesia, Central Sulawesi, Indonesia}},
-  institution = {Faculty of Engineering, Tadulako University},
-  year        = {2026},
-  type        = {Technical Working Paper},
-  address     = {Palu, Indonesia},
-  doi         = {10.13140/RG.2.2.17822.91204},
-  url         = {[https://www.researchgate.net/publication/414034353_SITANPAS_v2_Evolution_of_a_Digital_Fish-Catch_Information_and_Marketing_Platform_for_South_Ambesia_Central_Sulawesi_Indonesia](https://www.researchgate.net/publication/414034353_SITANPAS_v2_Evolution_of_a_Digital_Fish-Catch_Information_and_Marketing_Platform_for_South_Ambesia_Central_Sulawesi_Indonesia)}
-}
-```
-
 ## 📄 Dokumentasi Arsitektur & Panduan Terpisah
 
 Untuk menjaga kebersihan dokumentasi utama, rincian teknis, struktur folder, skema database, hingga panduan instalasi telah dipisahkan ke dalam direktori [`/md`](./md/):
